@@ -1,0 +1,20 @@
+{
+    "rm": "1000",
+    "recursos": {
+        "energia": 500,
+        "agua": 75,
+        "combustivel": 80
+    },
+    "fase": {
+        "nome": "Montanha",
+        "distancia": 42,
+        "altitude": 1800,
+        "dificuldade": 4
+    },
+    "energia_final": 164,
+    "agua_final": -51,
+    "combustivel_final": -136,
+    "penalidade": false,
+    "desidratacao": true,
+    "falha": true
+}

@@ -1,0 +1,112 @@
+RM: 3463
+Energia: 1732
+Água: 260
+Combustível: 277
+-------------------------
+RM: 3218
+Energia: 1609
+Água: 241
+Combustível: 257
+-------------------------
+RM: 3218
+Energia: 1609
+Água: 241
+Combustível: 257
+Status: MISSÃO CONCLUÍDA
+---------------------
+RM: 3463
+Energia: 1732
+Água: 260
+Combustível: 277
+Status: MISSÃO CONCLUÍDA
+---------------------
+RM: 3463
+Energia: 1732
+Água: 260
+Combustível: 277
+Status: MISSÃO CONCLUÍDA
+---------------------
+RM: 3218
+Energia: 1609
+Água: 241
+Combustível: 257
+Status: MISSÃO CONCLUÍDA
+---------------------
+RM: 7000
+Energia: 3500
+Água: 525
+Combustível: 560
+Status: MISSÃO CONCLUÍDA
+---------------------
+RM: 900
+Energia: 450
+Água: 68
+Combustível: 72
+Status: MISSÃO FALHOU
+---------------------
+RM: 900
+Energia: 450
+Água: 68
+Combustível: 72
+Status: MISSÃO FALHOU
+---------------------
+RM: 900
+Energia: 450
+Água: 68
+Combustível: 72
+Status: MISSÃO FALHOU
+---------------------
+RM: 199
+Energia: 100
+Água: 15
+Combustível: 16
+Status: MISSÃO FALHOU
+---------------------
+RM: 199
+Energia: 100
+Água: 15
+Combustível: 16
+Status: MISSÃO FALHOU
+---------------------
+RM: 8588
+Energia: 4294
+Água: 644
+Combustível: 687
+Status: MISSÃO CONCLUÍDA
+---------------------
+RM: 3218
+Energia: 1609
+Água: 241
+Combustível: 257
+Status: MISSÃO CONCLUÍDA
+---------------------
+RM: 8978
+Energia: 4489
+Água: 673
+Combustível: 718
+Status: MISSÃO CONCLUÍDA
+---------------------
+RM: 5803
+Energia: 2902
+Água: 435
+Combustível: 464
+Status: MISSÃO CONCLUÍDA
+---------------------
+RM: 9874
+Energia: 4937
+Água: 741
+Combustível: 790
+Status: MISSÃO CONCLUÍDA
+---------------------
+RM: 1000
+Energia: 500
+Água: 75
+Combustível: 80
+Status: MISSÃO FALHOU
+---------------------
+RM: 1000
+Energia: 500
+Água: 75
+Combustível: 80
+Status: MISSÃO FALHOU
+---------------------
